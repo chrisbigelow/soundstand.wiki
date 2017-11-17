@@ -4,5 +4,5 @@ Welcome to the soundstand wiki!
 * Database Schema
 * Routes
 * Sample State
-* Component Hierarchy
-* Wireframes
+* [Component Hierarchy](/Component-Hierarchy)
+* [Wireframes](/Wireframes)
