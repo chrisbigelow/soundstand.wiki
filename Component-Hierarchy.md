@@ -8,45 +8,45 @@
 
 ### Navbar
 
-* Navbar
-    * Components: SessionButtonsController & SessionButtons
-    * State: Session
+* `Navbar`
+    * Components: `SessionButtonsController` & `SessionButtons`
+    * State: `Session`
 
-### MainPage
+**Note:** All other components are rendered inside of `MainPage`.
 
-#### Songs
+### Songs
 
-* SongIndexContainer & SongIndex
+* `SongIndexContainer` & `SongIndex`
 
-* Route: /#/dashboard
-* State: songs, users
-* Components:
-     * SongIndexItem
-          * State: song[:id], users[:id], ui
+* **Route:** `/#/dashboard`
+* **State:** `songs`, `users`
+* **Components:**
+     * `SongIndexItem`
+          * **State:** `song[:id], users[:id], ui`
 
-* ProfileIndexContainer & SongIndex
+* `UserPageContainer` & `UserPage`
 
-* Route: /#/users/:userId
-* State: songs, users
-* Components:
-    * SongIndexItem
-        * State: songs[:id], users[:id], ui
+* **Route:** `/#/users/:userId`
+* **State:** `songs, users`
+* **Components:**
+    * `SongIndexItem`
+        * **State:** `songs[:id], users[:id], ui`
 
-* SongShowContainer & SongShow
+* `SongShowContainer` & `SongShow`
 
-    * Route: /#/songs/:songId
-    * State: songs[:id], users[:id], ui
+    * **Route:** `/#/songs/:songId`
+    * **State:** `songs[:id], users[:id], ui`
 
-* SongFormContainer + SongForm
+* `SongFormContainer` & `SongForm`
 
-    * Route: /#/songs/new
-    * State:errors.songForm
+    * **Route:** `/#/songs/new`
+    * **State:** `errors.songForm`
 
 #### Session
 
 * SessionFormContainer + SessionForm
-* Route: /#/login and /#/signup
-* State: errors.login
+    * **Route:** `/#/login` and `/#/signup`
+    * **State:** `errors.login`
 
 
 
