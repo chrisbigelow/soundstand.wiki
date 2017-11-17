@@ -12,9 +12,9 @@
     * Components: SessionButtonsController & SessionButtons
     * State: Session
 
-###MainPage
+### MainPage
 
-####Songs
+#### Songs
 
 *SongIndexContainer & SongIndex
 
@@ -42,7 +42,7 @@
 * Route: /#/songs/new
 * State:errors.songForm
 
-####Session
+#### Session
 
 * SessionFormContainer + SessionForm
 * Route: /#/login and /#/signup
