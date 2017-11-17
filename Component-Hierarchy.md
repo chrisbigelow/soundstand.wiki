@@ -6,11 +6,11 @@
         * Footer
 
 
-###Navbar
+### Navbar
 
 * Navbar
-    *Components: SessionButtonsController & SessionButtons
-    *State: Session
+    * Components: SessionButtonsController & SessionButtons
+    * State: Session
 
 ###MainPage
 
