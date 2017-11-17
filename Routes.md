@@ -2,28 +2,28 @@
 
 ## Frontend Routes
 
+* `/`
 * `/login`
 * `/signup`
-* `/songs - all songs, homepage`
-* `/users/:userId - user profile`
-* `/songs/new - upload a song`
-* `/songs/:songId - song show`
-* `/songs/:songId/edit - update a songs info`
+* `/songs` - all songs, homepage
+* `/users/username` - user profile
+* `/songs/:songId` - song show
+* `/songs/upload` - upload a song
 
 ## API Endpoints
 
 ### **`users`**
 * `POST /api/users` - sign up
-* `GET /api/users` - get users
+* `GET /api/users/:id` - get user
 
 
 ### **`songs`**
 
-* `GET /api/songs` - get all songs
+* `GET /api/songs` - get all songs for homepage
 * `GET /api/songs/:id `- returns song
-* `POST /api/songs` - creates a song
-* `PATCH /api/songs/:id` - edit a song
-* `DELETE /api/songs/:id` - remove a song
+* `POST /api/songs` - uploads a song
+* `PATCH /api/songs/:id` - edit a song (only available if current_user is song owner)
+* `DELETE /api/songs/:id` - remove a song (only available if current_user is song owner)
 
 ### **`comments`**
 * `GET /api/:user_id/comments` - get comments for user
