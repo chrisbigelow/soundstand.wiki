@@ -3,6 +3,6 @@ Welcome to the SoundStand wiki!
 * MVP List
 * Database Schema
 * [Routes](/chrisbigelow/soundstand/wiki/Routes)
-* Sample State
+* [Sample State](/chrisbigelow/soundstand/wiki/Sample-State)
 * [Component Hierarchy](/chrisbigelow/soundstand/wiki/Component-Hierarchy)
 * [Wireframes](/chrisbigelow/soundstand/wiki/Wireframes)
