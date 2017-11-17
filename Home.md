@@ -1,8 +1,8 @@
-Welcome to the soundstand wiki!
+Welcome to the SoundStand wiki!
 
 * MVP List
 * Database Schema
-* Routes
+* [Routes](/chrisbigelow/soundstand/wiki/Routes)
 * Sample State
 * [Component Hierarchy](/chrisbigelow/soundstand/wiki/Component-Hierarchy)
 * [Wireframes](/chrisbigelow/soundstand/wiki/Wireframes)
