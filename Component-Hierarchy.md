@@ -16,7 +16,7 @@
 
 #### Songs
 
-*SongIndexContainer & SongIndex
+* SongIndexContainer & SongIndex
 
 * Route: /#/dashboard
 * State: songs, users
@@ -24,7 +24,7 @@
      * SongIndexItem
           * State: song[:id], users[:id], ui
 
-*ProfileIndexContainer & SongIndex
+* ProfileIndexContainer & SongIndex
 
 * Route: /#/users/:userId
 * State: songs, users
