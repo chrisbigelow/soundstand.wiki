@@ -34,13 +34,13 @@
 
 * SongShowContainer & SongShow
 
-* Route: /#/songs/:songId
-* State: songs[:id], users[:id], ui
+    * Route: /#/songs/:songId
+    * State: songs[:id], users[:id], ui
 
 * SongFormContainer + SongForm
 
-* Route: /#/songs/new
-* State:errors.songForm
+    * Route: /#/songs/new
+    * State:errors.songForm
 
 #### Session
 
