@@ -17,6 +17,14 @@
                 img_url: "/profile/pic"
             }
             ...
+        },
+        comments: {
+            1: {
+                id: 1,
+                comment: "this song is dope!",
+                author_id: 11
+            },
+            ...
         }
     },
     ui: {
