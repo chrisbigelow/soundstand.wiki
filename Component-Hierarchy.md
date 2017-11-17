@@ -1,9 +1,9 @@
-## General
-* Root
-    * App
-        * NavBar
-        * MainPage
-        * Footer
+### Functional Components
+* `Root`
+    * `App`
+        * `NavBar`
+        * `MainPage`
+        * `Footer`
 
 
 ### Navbar
