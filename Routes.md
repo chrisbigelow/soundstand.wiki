@@ -5,7 +5,7 @@
 * `/login`
 * `/signup`
 * `/songs - all songs, homepage`
-# `/users/:userId - user profile`
+* `/users/:userId - user profile`
 * `/songs/new - create a chirp`
 * `/songs/:songId - song show`
 * `/songs/:songId/edit - update a songs info`
@@ -18,6 +18,7 @@
 
 
 ### **`songs`**
+
 * `GET /api/songs` - get all songs
 * `GET /api/songs/:id `- returns song
 * `POST /api/songs` - creates a song
