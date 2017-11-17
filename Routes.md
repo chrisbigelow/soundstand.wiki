@@ -6,7 +6,7 @@
 * `/signup`
 * `/songs - all songs, homepage`
 * `/users/:userId - user profile`
-* `/songs/new - create a chirp`
+* `/songs/new - upload a song`
 * `/songs/:songId - song show`
 * `/songs/:songId/edit - update a songs info`
 
