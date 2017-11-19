@@ -44,13 +44,13 @@
 | comment_id      | integer   | not null, foreign key     | 
 | user_id	  | integer   | not null, foreign key     |
 
-### Track Comments
+### Song Comments
 
 | column name     | data type | details                   | 
 |-----------------|-----------|---------------------------| 
 | id              | integer   | not null, primary key     |                  
 | comment_id      | integer   | not null, foreign key     | 
-| track_id	  | integer   | not null, foreign key     |
+| song_id	  | integer   | not null, foreign key     |
 
 
 
