@@ -1,6 +1,6 @@
 Welcome to the SoundStand wiki!
 
-* MVP List
+* [MVP List](/chrisbigelow/soundstand/wiki/MVP-List)
 * Database Schema
 * [Routes](/chrisbigelow/soundstand/wiki/Routes)
 * [Sample State](/chrisbigelow/soundstand/wiki/Sample-State)
