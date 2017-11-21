@@ -30,6 +30,12 @@
 * `POST /api/comments` - post a comment
 * `DELETE /api/comments` - delete a comment (only available if current_user is comment author)
 
+### **`session`**
+
+* `POST /api/session` - creates session (login)
+* `DELETE /api/session`- destroys session (logout)
+
+
 
 
 
