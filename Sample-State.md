@@ -32,6 +32,9 @@
             ...
         }
     },
+    playlist: {
+        songs: [1,3,5]
+    },
     ui: {
         loading: true / false
     },
