@@ -28,6 +28,7 @@
 ### **`comments`**
 * `GET /api/:user_id/comments` - get comments for user
 * `POST /api/comments` - post a comment
+* `DELETE /api/comments` - delete a comment (only available if current_user is comment author)
 
 
 
