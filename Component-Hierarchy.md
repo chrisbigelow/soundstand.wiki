@@ -17,12 +17,11 @@
 ### Songs
 
 * `SongIndexContainer` & `SongIndex`
-
-* **Route:** `/#/dashboard`
-* **State:** `songs`, `users`
-* **Components:**
-     * `SongIndexItem`
-          * **State:** `song[:id], users[:id], ui`
+    * **Route:** `/#/dashboard`
+    * **State:** `songs`, `users`
+    * **Components:**
+         * `SongIndexItem`
+              * **State:** `song[:id], users[:id], ui`
 
 * `UserPageContainer` & `UserPage`
 
