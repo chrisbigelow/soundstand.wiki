@@ -30,10 +30,11 @@
                 author_id: 11
             },
             ...
+        },
+        playlist: {
+            songs: [1,3,5]
         }
-    },
-    playlist: {
-        songs: [1,3,5]
+    }
     },
     ui: {
         loading: true / false
