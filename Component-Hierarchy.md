@@ -30,9 +30,20 @@
         * `SongIndexItem`
             * **State:** `songs[:id], users[:id], ui`
 
-* `SongShowContainer` & `SongShow`
+* `SongContainer` & `Song`
     * **Route:** `/#/songs/:songId`
     * **State:** `songs[:id], users[:id], ui`
+    * **Components:**
+        * `SongInfo`
+            * **State:** `songs[:id]`
+        * `User`
+            * **State:** `users`
+        * `CommentIndex`
+            * **State:** `songs[:id].comment_ids`
+        * `CommentItem`
+            * **State:** `comments[:id]`
+        * `CommentForm`
+            * **State:** `errors.comments`
 
 * `SongFormContainer` & `SongForm`
     * **Route:** `/#/songs/new`
