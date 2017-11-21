@@ -20,24 +20,21 @@
     * **Route:** `/#/dashboard`
     * **State:** `songs`, `users`
     * **Components:**
-         * `SongIndexItem`
-              * **State:** `song[:id], users[:id], ui`
+        * `SongIndexItem`
+            * **State:** `song[:id], users[:id], ui`
 
 * `UserPageContainer` & `UserPage`
-
-* **Route:** `/#/users/:userId`
-* **State:** `songs, users`
-* **Components:**
-    * `SongIndexItem`
-        * **State:** `songs[:id], users[:id], ui`
+    * **Route:** `/#/users/:userId`
+    * **State:** `songs, users`
+    * **Components:**
+        * `SongIndexItem`
+            * **State:** `songs[:id], users[:id], ui`
 
 * `SongShowContainer` & `SongShow`
-
     * **Route:** `/#/songs/:songId`
     * **State:** `songs[:id], users[:id], ui`
 
 * `SongFormContainer` & `SongForm`
-
     * **Route:** `/#/songs/new`
     * **State:** `errors.songForm`
 
