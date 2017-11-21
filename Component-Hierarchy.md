@@ -43,7 +43,7 @@
         * `CommentItem`
             * **State:** `comments[:id]`
         * `CommentForm`
-            * **State:** `errors.comments`
+            * **State:** `errors.commentForm`
 
 * `SongFormContainer` & `SongForm`
     * **Route:** `/#/songs/new`
