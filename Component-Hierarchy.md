@@ -8,8 +8,8 @@
 
 ### Navbar
 
-* `Navbar`
-    * Components: `SessionButtonsController` & `SessionButtons`
+* `NavbarContainer`
+    * Components: `Navbar`
     * State: `Session`
 
 **Note:** All other components are rendered inside of `MainPage`.
