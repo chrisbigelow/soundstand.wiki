@@ -25,7 +25,8 @@ profile picture: user `has_attached_file `
 | user_id	  | integer   | not null , foreign key    |
 
 song: song `has_attached_file`
-song photo: song 'has_attached_file'
+
+song photo: song `has_attached_file`
 
 ### Comments
 
