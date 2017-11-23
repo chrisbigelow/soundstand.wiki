@@ -20,10 +20,12 @@ profile picture: user `has_attached_file `
 | id              | integer   | not null, primary key     | 
 | title           | string    | not null                  | 
 | description     | string    | not null                  | 
-| img_url         | string    | not null                  | 
 | created_at      | datetime  | not null                  | 
 | updated_at      | datetime  | not null                  |
 | user_id	  | integer   | not null , foreign key    |
+
+song: song `has_attached_file`
+song photo: song 'has_attached_file'
 
 ### Comments
 
